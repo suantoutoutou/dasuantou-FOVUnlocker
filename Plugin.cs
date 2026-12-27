@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace Dasuantou.FOVUnlocker;
 
-[BepInPlugin("com.dasuantou.fovunlocker", "Dasuantou.FOVUnlocker", "1.0.0")]
+[BepInPlugin("com.dasuantou.fovunlocker", "dasuantou-FOVUnlocker", "1.0.1")]
 [BepInDependency("com.sptushonka.core")]
 public sealed class Plugin : BasePlugin
 {
@@ -28,7 +28,7 @@ public sealed class Plugin : BasePlugin
     public override void Load()
     {
         Logger = Log;
-        Log.LogInfo("FOVTEST: 1.0.0 loaded; FOV-specific delegate and integer slider test.");
+        Log.LogInfo("FOVTEST: 1.0.1 loaded; FOV-specific delegate and integer slider test.");
         if (Application.isBatchMode) return;
         var enabled = Config.Bind("Test", "EnableV2", true, "Enable experimental FOV setting and slider patches. Restart after change.");
         var maximum = Config.Bind("Test", "MaximumFov", 150, "Upper FOV bound (75..150). Restart after change.");

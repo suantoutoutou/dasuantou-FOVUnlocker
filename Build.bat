@@ -16,7 +16,7 @@ dotnet build Dasuantou.FOVUnlocker.csproj -c Release -t:Rebuild "-p:GameDir=%GAM
 if errorlevel 1 goto fail
 if not exist "%DLL%" goto fail
 echo BUILD OK. Close the game before installing. Server can remain running.
-choice /c YN /n /m "Install V1.0.0 into the test game now? [Y/N] "
+choice /c YN /n /m "Install V1.0.1 into the test game now? [Y/N] "
 if errorlevel 2 goto end
 if not errorlevel 1 goto end
 tasklist /FI "IMAGENAME eq EscapeFromTarkov.exe" /NH | find /I "EscapeFromTarkov.exe" >nul
